@@ -1,15 +1,7 @@
-
-[![trophy](https://hacked-github-stat-trophies.vercel.app/?username=python-coding-404&theme=onedark&column=5)](https://github.com/ryo-ma/github-profile-trophy)
-
-
-
-
+Don't mind my earlier mistakes.
   
   ![GitHub User's stars](https://img.shields.io/github/stars/python-coding-404?style=flat-square&affiliations=OWNER%2CCOLLABORATOR&label=GH%20stars)
-  
-  
-
-
+[![trophy](https://hacked-github-stat-trophies.vercel.app/?username=python-coding-404&theme=onedark&column=5)](https://github.com/ryo-ma/github-profile-trophy)
 
 
 <div align="center">
