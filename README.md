@@ -3,12 +3,12 @@
 
 
 
-<div align="center">
+
   
   ![GitHub User's stars](https://img.shields.io/github/stars/python-coding-404?style=flat-square&affiliations=OWNER%2CCOLLABORATOR&label=GH%20stars)
   
   
-</div>
+
 
 
 
